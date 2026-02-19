@@ -1,0 +1,91 @@
+/* Remove default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: transparent;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.4s;
+}
+
+/* Navbar after scroll */
+nav.scrolled {
+  background: rgb(75, 139, 91);
+}
+
+/* Logo */
+.logo {
+  color: green;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Menu */
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: green;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+  background-color: yellowgreen;
+  color: rgb(255, 0, 0);
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* Landing Section */
+.home {
+  height: 100vh;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Extra Content */
+.content {
+  height: 100vh;
+  background: linear-gradient(to right, #141e30, #243b55);
+  padding: 100px 40px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: green;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background: black;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    display: none;
+  }
+}
